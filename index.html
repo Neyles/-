@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тренажёр ОГЭ по английскому языку</title>
+  <meta name="description" content="Тренажёр ОГЭ по английскому языку: варианты из открытого банка ФИПИ, задания 1–35 и устная часть, проверка кратких ответов и сохранение работ.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-nav="home">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main" class="site-main">
+    <div class="wrap">
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">Тренажёр ОГЭ по английскому языку</h1>
+        <p>
+          Готовые варианты по структуре КИМ: аудирование со звуком, чтение, грамматика, словообразование,
+          лексика, письмо и устная часть. Краткие ответы проверяются сразу, письмо и устные ответы
+          можно сохранить. Результат показывается в первичных баллах с разбивкой по разделам.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" id="start-variant" href="variant.html?section=listening&amp;variant=1">Начать вариант</a>
+          <a class="btn secondary" href="#structure">Структура экзамена</a>
+          <a class="btn ghost" href="#how">Как заниматься</a>
+        </div>
+      </section>
+
+      <dl class="facts">
+        <div>
+          <dt>Письменная часть</dt>
+          <dd>35 <small>заданий</small></dd>
+        </div>
+        <div>
+          <dt>Первичные баллы</dt>
+          <dd>68 <small>максимум</small></dd>
+        </div>
+        <div>
+          <dt>Время</dt>
+          <dd>120 <small>мин + 15 мин</small></dd>
+        </div>
+        <div>
+          <dt>Разделов</dt>
+          <dd>7 <small>тренажёров</small></dd>
+        </div>
+      </dl>
+
+      <section class="section" aria-labelledby="sections-title">
+        <h2 id="sections-title">Разделы ОГЭ</h2>
+        <div id="home-sections"></div>
+      </section>
+
+      <section class="section" aria-labelledby="structure-title" id="structure">
+        <h2 id="structure-title">Структура варианта и баллы</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <caption>Первичные баллы по разделам спецификации КИМ ОГЭ по английскому языку</caption>
+            <thead>
+              <tr>
+                <th scope="col">Раздел</th>
+                <th scope="col">Задания</th>
+                <th scope="col" class="num">Макс. ПБ</th>
+                <th scope="col">Рекомендуемое время</th>
+              </tr>
+            </thead>
+            <tbody id="structure-body"></tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px;font-size:14px;color:var(--ink-muted)">
+          Задания 1–4, 6–11, 13–34 — по 1 баллу; задание 5 — 5 баллов; задание 12 — 6 баллов;
+          задание 35 (письмо) — до 10 баллов по критериям К1–К4; устная часть — до 15 баллов.
+          * «Лексика» и «Словообразование» — это одна группа заданий 29–34: в сумму 68 баллов она
+          входит один раз, отдельные разделы нужны для тренировки по типам заданий.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="how-title" id="how">
+        <h2 id="how-title">Как заниматься</h2>
+        <div class="grid cols-2">
+          <ol class="steps">
+            <li>
+              <strong>Решите вариант целиком</strong>
+              <span>Начните с аудирования, затем чтение, грамматика и лексика. Ответы сохраняются автоматически.</span>
+            </li>
+            <li>
+              <strong>Посмотрите разбор</strong>
+              <span>На странице ответов видны ваши ответы, эталон и пояснения по каждому заданию.</span>
+            </li>
+            <li>
+              <strong>Отработайте слабый раздел</strong>
+              <span>Откройте раздел с наименьшим числом баллов и пройдите задания по типам.</span>
+            </li>
+            <li>
+              <strong>Возвращайтесь к письму и устной части</strong>
+              <span>Сохраняйте работы: через неделю ошибки видны лучше.</span>
+            </li>
+          </ol>
+          <div class="card">
+            <h3>Ваш прогресс</h3>
+            <div id="home-progress"></div>
+            <h3 style="margin-top:22px">Последние работы</h3>
+            <div id="home-works"></div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/content-extra.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
