@@ -70,7 +70,7 @@
         typeCode: 'Задания 1–4 · понимание запрашиваемой информации',
         kind: 'choice',
         instruction: 'Вы услышите четыре коротких текста, обозначенных буквами A–D. Запишите цифру 1, 2 или 3, соответствующую выбранному варианту ответа.',
-        audio: ['assets/audio/l1-part1.m4a'],
+        audio: ['assets/audio/l1-t1.m4a'],
         prompt: 'The hiking instructor advises the hikers on …',
         options: [
           { v: '1', t: 'how to cook food on a fire.' },
@@ -86,7 +86,7 @@
         typeCode: 'Задания 1–4 · понимание запрашиваемой информации',
         kind: 'choice',
         instruction: 'Запишите цифру 1, 2 или 3, соответствующую выбранному варианту ответа.',
-        audio: ['assets/audio/l1-part1.m4a'],
+        audio: ['assets/audio/l1-t2.m4a'],
         prompt: 'What present does Mary suggest buying for their mother?',
         options: [
           { v: '1', t: 'A pot plant.' },
@@ -102,7 +102,7 @@
         typeCode: 'Задания 1–4 · понимание запрашиваемой информации',
         kind: 'choice',
         instruction: 'Запишите цифру 1, 2 или 3, соответствующую выбранному варианту ответа.',
-        audio: ['assets/audio/l1-part1.m4a'],
+        audio: ['assets/audio/l1-t3.m4a'],
         prompt: 'Nancy doesn’t want to participate in the family business because …',
         options: [
           { v: '1', t: 'she is allergic to cats.' },
@@ -118,7 +118,7 @@
         typeCode: 'Задания 1–4 · понимание запрашиваемой информации',
         kind: 'choice',
         instruction: 'Запишите цифру 1, 2 или 3, соответствующую выбранному варианту ответа.',
-        audio: ['assets/audio/l1-part1.m4a'],
+        audio: ['assets/audio/l1-t4.m4a'],
         prompt: 'What are Alice and Ron going to have for lunch?',
         options: [
           { v: '1', t: 'Pancakes.' },
@@ -135,7 +135,13 @@
         kind: 'grid',
         gridStyle: 'match',
         instruction: 'Вы готовите тематическую радиопередачу с высказываниями пяти разных людей A–E. Подберите к каждому высказыванию соответствующую ему по содержанию рубрику из списка 1–6. Используйте каждую рубрику только один раз. В списке есть одна лишняя рубрика.',
-        audio: ['assets/audio/l1-part2.m4a'],
+        audio: [
+          'assets/audio/l1-s-a.m4a',
+          'assets/audio/l1-s-b.m4a',
+          'assets/audio/l1-s-c.m4a',
+          'assets/audio/l1-s-d.m4a',
+          'assets/audio/l1-s-e.m4a'
+        ],
         pool: [
           'I avoid these kinds of films',
           'I choose wisely',

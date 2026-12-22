@@ -569,6 +569,28 @@ table.data tbody tr.is-total td { background: var(--bg-soft); font-weight: 700; 
 .task-list .task-body .task-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .task-list .task-action { padding-top: 2px; }
 
+.variant-picker {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+}
+.variant-picker label { font-size: 14px; font-weight: 600; }
+.variant-picker select {
+  min-width: 82px;
+  min-height: 40px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
 .variant-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
 .variant-list li {
   display: flex;

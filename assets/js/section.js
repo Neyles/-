@@ -100,6 +100,27 @@
   /* Варианты */
   var variantsHost = document.getElementById('section-variants');
   if (variantsHost) {
+    var picker = el('div', { 'class': 'variant-picker' });
+    var pickerLabel = el('label', { 'for': 'variant-number', text: 'Перейти к варианту №' });
+    var pickerSelect = el('select', { id: 'variant-number', 'aria-label': 'Выберите номер варианта' });
+    section.variants.forEach(function (v) {
+      pickerSelect.appendChild(el('option', { value: String(v.num), text: String(v.num) }));
+    });
+    var pickerButton = el('button', { type: 'button', 'class': 'btn small', text: 'Открыть вариант' });
+    pickerButton.addEventListener('click', function () {
+      var chosen = section.variants.filter(function (v) { return String(v.num) === pickerSelect.value; })[0];
+      if (!chosen) return;
+      if (section.answerType === 'long') {
+        window.location.href = (section.workPage || 'writing-work.html') + '?task=' + encodeURIComponent(chosen.id);
+      } else {
+        window.location.href = 'variant.html?section=' + encodeURIComponent(section.id) + '&variant=' + encodeURIComponent(chosen.num);
+      }
+    });
+    picker.appendChild(pickerLabel);
+    picker.appendChild(pickerSelect);
+    picker.appendChild(pickerButton);
+    variantsHost.appendChild(picker);
+
     var vlist = el('ul', { 'class': 'variant-list' });
     section.variants.forEach(function (v) {
       var isLong = section.answerType === 'long';
